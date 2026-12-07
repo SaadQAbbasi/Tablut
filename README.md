@@ -50,8 +50,8 @@ The performance-critical parts (board representation, legal move generation, fea
 ## Setup
 
 ```bash
-git clone git@github.com:SaadQAbbasi/Tablut-game-challenge-deploy.git
-cd Tablut-game-challenge-deploy
+git clone git@github.com:SaadQAbbasi/Tablut.git
+cd Tablut
 
 # Create and activate a virtual environment
 python3 -m venv .venv
