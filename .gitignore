@@ -1,0 +1,5 @@
+src/__pycache__
+.venv/
+src/*.so
+src/*.c
+src/build/
